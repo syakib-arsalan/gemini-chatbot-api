@@ -4,21 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>MedBuddy - Asisten Kesehatan AI Anda</title>
-  <meta name="description" content="Tanyakan gejala medis awal, tips kesehatan, dan info obat umum kepada MedBuddy, asisten kesehatan virtual AI Anda yang empati dan cepat." />
+  <meta name="description" content="Tanyakan gejala medis awal, tips kesehatan, dan info obat umum kepada MedBuddy, asisten kesehatan virtual AI Anda yang empati dan cepat. Final Project Course Hacktiv8 - Program Maju Bareng AI." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css"/>
-  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
   <!-- Disclaimer Banner -->
   <div class="disclaimer-banner" id="disclaimer-banner">
     <div class="disclaimer-content">
-      <i data-lucide="alert-triangle" class="disclaimer-icon"></i>
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="disclaimer-icon"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       <span><strong>Pemberitahuan Penting:</strong> MedBuddy adalah asisten AI edukasi kesehatan, <strong>bukan pengganti diagnosis dokter</strong>. Jika terjadi kondisi darurat, hubungi <strong>119</strong> atau pergi ke IGD sekarang!</span>
     </div>
-    <button class="disclaimer-close" id="close-disclaimer" aria-label="Tutup"><i data-lucide="x"></i></button>
+    <button class="disclaimer-close" id="close-disclaimer" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
   </div>
 
   <div class="app-container">
@@ -36,7 +37,7 @@
       </div>
       <div class="header-actions">
         <button id="clear-chat-btn" title="Mulai Ulang Percakapan" aria-label="Mulai Ulang Percakapan">
-          <i data-lucide="rotate-ccw"></i>
+          <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4v6h6"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
           <span>Mulai Ulang</span>
         </button>
       </div>
@@ -50,33 +51,46 @@
     <!-- Suggestion Chips -->
     <div class="suggestion-container" id="suggestion-container">
       <button class="suggestion-chip" data-query="Apa gejala umum flu burung dan bagaimana pencegahannya?">
-        <i data-lucide="thermometer"></i> Gejala Flu & Demam
+        <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> Gejala Flu & Demam
       </button>
       <button class="suggestion-chip" data-query="Berikan tips menjaga pola hidup sehat untuk mencegah kolesterol tinggi.">
-        <i data-lucide="heart"></i> Tips Hidup Sehat
+        <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Tips Hidup Sehat
       </button>
       <button class="suggestion-chip" data-query="Apa efek samping umum dari obat Paracetamol dan aturan minumnya?">
-        <i data-lucide="pill"></i> Efek Paracetamol
+        <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4.83 19.17a8.5 8.5 0 0 1 12.02-12.02l3.35 3.35a8.5 8.5 0 0 1-12.02 12.02z"/><line x1="9.07" y1="9.07" x2="14.93" y2="14.93"/></svg> Efek Paracetamol
       </button>
       <button class="suggestion-chip" data-query="Bagaimana pertolongan pertama pada luka bakar ringan akibat air panas?">
-        <i data-lucide="flame"></i> P3K Luka Bakar
+        <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> P3K Luka Bakar
       </button>
     </div>
 
     <!-- Chat Form / Footer -->
     <footer class="app-footer">
+      <!-- Hidden file inputs -->
+      <input type="file" id="image-input" accept="image/png, image/jpeg, image/webp" style="display: none;" />
+      <input type="file" id="doc-input" accept="application/pdf, text/plain" style="display: none;" />
+
+      <!-- Attachment Preview Area -->
+      <div class="attachment-preview-area" id="attachment-preview-area" style="display: none;"></div>
+
       <form id="chat-form">
         <div class="input-wrapper">
-          <i data-lucide="message-square" class="input-icon"></i>
+          <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="input-icon"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           <input type="text" id="user-input" placeholder="Tanyakan keluhan kesehatan Anda di sini..." autocomplete="off" required />
           <div class="input-actions">
-            <button type="button" class="action-btn" id="voice-mock-btn" title="Fitur suara belum tersedia" aria-label="Suara">
-              <i data-lucide="mic"></i>
+            <button type="button" class="action-btn" id="attach-image-btn" title="Unggah Gambar Penyakit (PNG/JPG)" aria-label="Unggah Gambar">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </button>
+            <button type="button" class="action-btn" id="attach-doc-btn" title="Unggah Dokumen/Hasil Lab (PDF/TXT)" aria-label="Unggah Dokumen">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </button>
+            <button type="button" class="action-btn" id="voice-record-btn" title="Rekam Suara Keluhan" aria-label="Rekam Suara">
+              <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="voice-mic-icon"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
             </button>
           </div>
         </div>
         <button type="submit" id="send-btn" class="send-btn" disabled>
-          <i data-lucide="send"></i>
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
           <span>Kirim</span>
         </button>
       </form>
