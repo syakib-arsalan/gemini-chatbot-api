@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MedBuddy - Asisten Kesehatan AI Anda</title>
+  <meta name="description" content="Tanyakan gejala medis awal, tips kesehatan, dan info obat umum kepada MedBuddy, asisten kesehatan virtual AI Anda yang empati dan cepat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Disclaimer Banner -->
+  <div class="disclaimer-banner" id="disclaimer-banner">
+    <div class="disclaimer-content">
+      <i data-lucide="alert-triangle" class="disclaimer-icon"></i>
+      <span><strong>Pemberitahuan Penting:</strong> MedBuddy adalah asisten AI edukasi kesehatan, <strong>bukan pengganti diagnosis dokter</strong>. Jika terjadi kondisi darurat, hubungi <strong>119</strong> atau pergi ke IGD sekarang!</span>
+    </div>
+    <button class="disclaimer-close" id="close-disclaimer" aria-label="Tutup"><i data-lucide="x"></i></button>
+  </div>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="bot-profile">
+        <div class="avatar-container">
+          <img src="avatar.png" alt="MedBuddy Avatar" class="bot-avatar" />
+          <span class="status-indicator online"></span>
+        </div>
+        <div class="bot-info">
+          <h1>MedBuddy</h1>
+          <p class="bot-status">Aktif • AI Health Assistant</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="clear-chat-btn" title="Mulai Ulang Percakapan" aria-label="Mulai Ulang Percakapan">
+          <i data-lucide="rotate-ccw"></i>
+          <span>Mulai Ulang</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Chat Box -->
+    <main id="chat-box" class="chat-box">
+      <!-- Dynamic chat messages go here -->
+    </main>
+
+    <!-- Suggestion Chips -->
+    <div class="suggestion-container" id="suggestion-container">
+      <button class="suggestion-chip" data-query="Apa gejala umum flu burung dan bagaimana pencegahannya?">
+        <i data-lucide="thermometer"></i> Gejala Flu & Demam
+      </button>
+      <button class="suggestion-chip" data-query="Berikan tips menjaga pola hidup sehat untuk mencegah kolesterol tinggi.">
+        <i data-lucide="heart"></i> Tips Hidup Sehat
+      </button>
+      <button class="suggestion-chip" data-query="Apa efek samping umum dari obat Paracetamol dan aturan minumnya?">
+        <i data-lucide="pill"></i> Efek Paracetamol
+      </button>
+      <button class="suggestion-chip" data-query="Bagaimana pertolongan pertama pada luka bakar ringan akibat air panas?">
+        <i data-lucide="flame"></i> P3K Luka Bakar
+      </button>
+    </div>
+
+    <!-- Chat Form / Footer -->
+    <footer class="app-footer">
+      <form id="chat-form">
+        <div class="input-wrapper">
+          <i data-lucide="message-square" class="input-icon"></i>
+          <input type="text" id="user-input" placeholder="Tanyakan keluhan kesehatan Anda di sini..." autocomplete="off" required />
+          <div class="input-actions">
+            <button type="button" class="action-btn" id="voice-mock-btn" title="Fitur suara belum tersedia" aria-label="Suara">
+              <i data-lucide="mic"></i>
+            </button>
+          </div>
+        </div>
+        <button type="submit" id="send-btn" class="send-btn" disabled>
+          <i data-lucide="send"></i>
+          <span>Kirim</span>
+        </button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
